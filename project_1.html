@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <link rel="stylesheet" href="pro_1CSS.css">
+    </head>
+    <body id="body">
+        <header align="center">
+       <h1 style="color:rgb(22, 120, 191)">CODE BATTLE</h1> 
+        <h2>Sovle hard problem Prove your code</h2>
+        </header>
+        <p style="text-align: center;">Welcome to CodeBattle, the premier collegiate and developer algorithmic arena.
+        Compete across five core languages, climb the live leaderboard, and benchmark your problem-solving speed.</p>
+        <div class="c1">
+        <div class="c2"><b>Supported Languages</b><br><br> Submit solutions in Java, Python, C, C++, or JavaScript. Standard libraries are enabled for all tracks.</div>
+        <div class="c2"><b>Tiered Divisions</b><br><br>Compete fairly within your selected experience division: Beginner, Intermediate, or Advanced.</div>
+        <div class="c2"><b>Rewards & Recognition</b><br><br>Top finishers receive merit certificates, verified leaderboard badges, and featured spotlight profiles on the portal.</div>
+        <div class="c2">
+            <b>Contest Guidelines</b>
+            <ul>
+            <li>All submitted code must be original work authored during the contest window.</li>
+        <li>Each participant may submit only one official registration entry.</li>
+        <li>Solutions are evaluated on correctness, edge-case handling, and time complexity.</li>
+            </ul>
+    </div>
+        </div>
+        <div class="c3">
+            <p><b>Contest Registration Form</b><br>
+            All fields marked * are required</p>
+            <form id="registerForm">
+                <label for="name">Full Name *</label>
+                <input type="text" placeholder="eg:Santosbabu" required>
+            <br><br>
+           <label for="Planguage">Programming Language *</label>
+                <select required>
+                    <option>--- Select a programming language ---</option>
+                    <option>Python</option>
+                    <option>Java</option>
+                    <option>C</option>
+                    <option>C++</option>
+                    <option>JavaScript</option>
+                </select>
+                <br><br>
+            <label for="exp">Programming Experience *</label><br>
+           <label class="c4">
+            <input type="radio" name="exp">
+            <label for="exp">Beginner</label><br>
+            <input type="radio" name="exp">
+            <label for="exp">Intermediate</label><br>
+            <input type="radio" name="exp">
+            <label for="exp">Advance</label>
+           </label><br><br>
+           <label for="email">Email Address *
+        <input type="email"  placeholder="eg: abc@gmail.com"required><br><br>
+        <input type="checkbox" id="agree">
+        
+        I agree to the <a href="" >CodeBattle Terms and conditions</a> and confirm my details are accurate
+        <br><br>
+        <div class="c5"><button class="b1" type="submit"> Register for contset</button>
+        <button class="b2" type="reset"> Reset</button>
+        </label>
+    </div>
+        
+        <p id="successMsg" style="display: none; color: aqua;">Registeration Successful!!!! Welcome to code Battle</p>
+    </div>
+    </form>
+    <script>
+        const form = document.getElementById('registerForm');
+const successMsg = document.getElementById('successMsg');
+
+form.addEventListener('submit', function(e) {
+  e.preventDefault(); 
+  const agree = document.getElementById('agree');
+  if (!agree.checked) {
+    alert('Please agree to Terms & Rules');
+    return;
+  }
+  successMsg.style.display = 'block';
+});
+form.addEventListener('reset', function() {
+  successMsg.style.display = 'none';
+});
+    </script>
+    <footer><pre>CodeBattle</pre>
+<pre>Algorithmic Coding Contest Entry Portal • Built with HTML5, CSS3 & Vanilla JS.</pre>
+
+<pre>Overview    ContestInfo    Rules    Register</pre>
+<pre>© 2026 CodeBattle Portal. All rights reserved.</pre></footer>
+    </body>
+</html>
